@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solicitud de servicio de formación profesional</title>
+<link rel="stylesheet" href="./css/infotep.cs">
+</head>
+<body>
+<form class="hoja" id="formulario" onsubmit="return false;">
+
+  <header>
+    <div class="logo-espacio">Espacio para el logo de la institución</div>
+    <div class="fecha"><label for="fecha">Fecha</label><input type="date" id="fecha" name="fecha"></div>
+  </header>
+
+  <h1>SOLICITUD DE SERVICIO DE FORMACIÓN PROFESIONAL</h1>
+
+  <div class="seccion">DATOS DEL SERVICIO</div>
+  <div class="fila">
+    <div class="campo completo"><label for="curso">1- Servicio/Curso solicitado</label><input type="text" id="curso" name="curso"></div>
+  </div>
+  <div class="fila">
+    <div class="campo completo">
+      <span class="etq">2- Horario disponible</span>
+      <div class="opciones">
+        <label><input type="checkbox" name="horario" value="Mañana"> Mañana</label>
+        <label><input type="checkbox" name="horario" value="Tarde"> Tarde</label>
+        <label><input type="checkbox" name="horario" value="Noche"> Noche</label>
+        <label><input type="checkbox" name="horario" value="Sábado"> Sábado</label>
+        <label><input type="checkbox" name="horario" value="Domingo"> Domingo</label>
+      </div>
+    </div>
+  </div>
+
+  <div class="seccion">DATOS PERSONALES</div>
+  <div class="fila">
+    <div class="campo"><label for="apellidos">3- Apellidos</label><input type="text" id="apellidos" name="apellidos"></div>
+    <div class="campo"><label for="nombres">4- Nombres</label><input type="text" id="nombres" name="nombres"></div>
+  </div>
+  <div class="fila">
+    <div class="campo"><label for="apodo">5- Apodo</label><input type="text" id="apodo" name="apodo"></div>
+    <div class="campo"><label for="cedula">6- Cédula o pasaporte</label><input type="text" id="cedula" name="cedula"></div>
+  </div>
+  <div class="fila">
+    <div class="campo chico">
+      <span class="etq">7- Sexo</span>
+      <div class="opciones">
+        <label><input type="radio" name="sexo" value="M"> M</label>
+        <label><input type="radio" name="sexo" value="F"> F</label>
+      </div>
+    </div>
+    <div class="campo">
+      <span class="etq">8- Estado civil</span>
+      <div class="opciones">
+        <label><input type="radio" name="estado_civil" value="Soltero/a"> Soltero/a</label>
+        <label><input type="radio" name="estado_civil" value="Casado/a"> Casado/a</label>
+        <label><input type="radio" name="estado_civil" value="Divorciado/a"> Divorciado/a</label>
+        <label><input type="radio" name="estado_civil" value="Unión libre"> Unión libre</label>
+      </div>
+    </div>
+  </div>
+  <div class="fila">
+    <div class="campo completo"><label for="direccion">9- Dirección</label><input type="text" id="direccion" name="direccion"></div>
+  </div>
+  <div class="fila">
+    <div class="campo"><label for="provincia">10- Provincia</label><input type="text" id="provincia" name="provincia"></div>
+    <div class="campo"><label for="ciudad">11- Ciudad</label><input type="text" id="ciudad" name="ciudad"></div>
+  </div>
+  <div class="fila">
+    <div class="campo"><label for="municipio">12- Municipio</label><input type="text" id="municipio" name="municipio"></div>
+    <div class="campo"><label for="sector">13- Sector/Barrio</label><input type="text" id="sector" name="sector"></div>
+  </div>
+  <div class="fila">
+    <div class="campo"><label for="tel_res">14- Teléfonos: Residencial</label><input type="tel" id="tel_res" name="tel_residencial"></div>
+    <div class="campo"><label for="tel_mov">Móvil</label><input type="tel" id="tel_mov" name="tel_movil"></div>
+    <div class="campo"><label for="tel_otro">Otro</label><input type="tel" id="tel_otro" name="tel_otro"></div>
+  </div>
+  <div class="fila">
+    <div class="campo"><label for="nacimiento">15- Fecha de nacimiento</label><input type="date" id="nacimiento" name="fecha_nacimiento"></div>
+    <div class="campo chico"><label for="edad">16- Edad</label><input type="number" id="edad" name="edad" min="0" max="120"></div>
+  </div>
+  <div class="fila">
+    <div class="campo completo"><label for="lugar_nac">17- Lugar de nacimiento</label><input type="text" id="lugar_nac" name="lugar_nacimiento"></div>
+  </div>
+  <div class="fila">
+    <div class="campo completo"><label for="correo">18- Correo electrónico</label><input type="email" id="correo" name="correo"></div>
+  </div>
+  <div class="fila">
+    <div class="campo">
+      <span class="etq">19- ¿Es usted una persona con discapacidad?</span>
+      <div class="opciones">
+        <label><input type="radio" name="discapacidad" value="Sí"> Sí</label>
+        <label><input type="radio" name="discapacidad" value="No"> No</label>
+      </div>
+    </div>
+    <div class="campo">
+      <span class="etq">En caso afirmativo, especifique cuál</span>
+      <div class="opciones">
+        <label><input type="checkbox" name="tipo_discapacidad" value="Auditiva"> Auditiva</label>
+        <label><input type="checkbox" name="tipo_discapacidad" value="Motriz"> Motriz</label>
+        <label><input type="checkbox" name="tipo_discapacidad" value="Visual"> Visual</label>
+        <label><input type="checkbox" name="tipo_discapacidad" value="Intelectual"> Intelectual</label>
+      </div>
+    </div>
+  </div>
+
+  <div class="seccion">DATOS EDUCACIONALES</div>
+  <div class="fila">
+    <div class="campo">
+      <span class="etq">20- Estudia en la actualidad</span>
+      <div class="opciones">
+        <label><input type="radio" name="estudia" value="Sí"> Sí</label>
+        <label><input type="radio" name="estudia" value="No"> No</label>
+      </div>
+    </div>
+    <div class="campo"><label for="horario_estudio">En qué horario</label><input type="text" id="horario_estudio" name="horario_estudio"></div>
+  </div>
+  <span class="etq">21- Nivel de educación</span>
+  <p class="nota">Marcar el último curso aprobado en la educación formal.</p>
+  <div class="nivel">
+    <label class="nivel-op"><input type="checkbox" name="nivel" value="Sabe leer y escribir"> Sabe leer y escribir</label><span></span>
+    <label class="nivel-op"><input type="checkbox" name="nivel" value="Educación básica"> Educación básica</label>
+    <div class="sub"><input type="text" name="grado_basica" placeholder="Grado"></div>
+    <label class="nivel-op"><input type="checkbox" name="nivel" value="Educación media"> Educación media</label>
+    <div class="sub"><input type="text" name="grado_media" placeholder="Grado"></div>
+    <label class="nivel-op"><input type="checkbox" name="nivel" value="Universitario incompleto"> Universitario incompleto</label>
+    <div class="sub"><input type="text" name="nivel_univ" placeholder="Nivel"><input type="text" name="carrera" placeholder="Carrera"></div>
+    <label class="nivel-op"><input type="checkbox" name="nivel" value="Universitario completo"> Universitario completo</label>
+    <div class="sub"><input type="text" name="profesion" placeholder="Profesión"></div>
+  </div>
+
+  <div class="seccion">DATOS LABORALES</div>
+  <div class="fila">
+    <div class="campo completo">
+      <span class="etq">22- Situación laboral</span>
+      <div class="opciones">
+        <label><input type="radio" name="situacion_laboral" value="Empleado"> Empleado</label>
+        <label><input type="radio" name="situacion_laboral" value="Desempleado"> Desempleado</label>
+        <label><input type="radio" name="situacion_laboral" value="Buscando primer empleo"> Buscando primer empleo</label>
+        <label><input type="radio" name="situacion_laboral" value="Cuenta propia"> Trabajador por cuenta propia</label>
+        <label><input type="radio" name="situacion_laboral" value="Jornalero"> Jornalero (chiripero)</label>
+        <label><input type="radio" name="situacion_laboral" value="Empresa familiar"> Trabajador empresa familiar</label>
+      </div>
+    </div>
+  </div>
+  <p class="nota"><strong>RELLENAR SOLO SI ES EMPLEADO</strong></p>
+  <div class="fila">
+    <div class="campo"><label for="empresa">23- Nombre de la empresa</label><input type="text" id="empresa" name="empresa"></div>
+    <div class="campo"><label for="tel_empresa">24- Teléfono</label><input type="tel" id="tel_empresa" name="tel_empresa"></div>
+  </div>
+  <div class="fila">
+    <div class="campo"><label for="ocupacion">25- Ocupación o puesto que usted desempeña actualmente</label><input type="text" id="ocupacion" name="ocupacion"></div>
+    <div class="campo"><label for="horario_trabajo">26- Horario de trabajo</label><input type="text" id="horario_trabajo" name="horario_trabajo"></div>
+  </div>
+  <div class="fila">
+    <div class="campo completo"><label for="actividad">27- Actividad principal de la empresa</label><input type="text" id="actividad" name="actividad_empresa"></div>
+  </div>
+
+  <div class="seccion">INFORMACIONES IMPORTANTES</div>
+  <div class="info">
+    <div>
+      <h4>TODOS LOS SOLICITANTES</h4>
+      <p>Deben anexar fotocopia de:</p>
+      <ul>
+        <li>Cédula de identidad y electoral o pasaporte</li>
+        <li>Documentación que avale nivel de escolaridad (siempre que el programa de formación exija escolaridad básica, media, etc.)</li>
+      </ul>
+    </div>
+    <div>
+      <h4>SOLICITANTES REMITIDOS POR EMPRESAS</h4>
+      <p>Deben anexar constancia de trabajo de la empresa donde labora.</p>
+      <h4>SOLICITANTES DE EVALUACIÓN/CERTIFICACIÓN</h4>
+      <p>Deben presentar constancia de trabajo en la ocupación a evaluar.</p>
+    </div>
+  </div>
+
+  <div class="firma"><div class="linea">Firma del solicitante</div></div>
+
+  <div class="interno">
+    <h3>Para ser rellenado por personal autorizado solamente</h3>
+    <div class="fila">
+      <div class="campo"><label for="recibido">Recibido por</label><input type="text" id="recibido" name="recibido_por"></div>
+      <div class="campo"><label for="fecha_rec">Fecha</label><input type="date" id="fecha_rec" name="fecha_recibido"></div>
+    </div>
+    <div class="fila">
+      <div class="campo"><label for="responsable">Persona responsable</label><input type="text" id="responsable" name="responsable"></div>
+      <div class="campo"><label for="gerencia">Gerencia regional</label><input type="text" id="gerencia" name="gerencia_regional"></div>
+    </div>
+    <div class="fila">
+      <div class="campo completo"><label for="centro">Centro, empresa o institución</label><input type="text" id="centro" name="centro"></div>
+    </div>
+  </div>
+
+  <div class="acciones">
+    <button type="button" onclick="window.print()">Imprimir / Guardar PDF</button>
+    <button type="reset" class="sec">Limpiar formulario</button>
+  </div>
+</form>
+
+<script>
+  // Calcula la edad automáticamente a partir de la fecha de nacimiento
+  document.getElementById('nacimiento').addEventListener('change', function () {
+    if (!this.value) return;
+    var n = new Date(this.value), h = new Date();
+    var edad = h.getFullYear() - n.getFullYear();
+    var m = h.getMonth() - n.getMonth();
+    if (m < 0 || (m === 0 && h.getDate() < n.getDate())) edad--;
+    document.getElementById('edad').value = edad >= 0 ? edad : '';
+  });
+  // Fecha de hoy por defecto
+  document.getElementById('fecha').valueAsDate = new Date();
+</script>
+</body>
+</html>
